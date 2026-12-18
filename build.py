@@ -31,7 +31,7 @@ TEMPLATE = """<!DOCTYPE html>
 <main class="card">
 {body}
 </main>
-<footer>&copy; 2026 Fahad Haqqi &middot; <a href="mailto:{email}">{email}</a></footer>
+<footer>&copy; 2026 PR Shark &middot; <a href="mailto:{email}">{email}</a></footer>
 </div>
 </body>
 </html>
