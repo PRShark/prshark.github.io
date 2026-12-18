@@ -1,0 +1,25 @@
+:root{--ink:#0B1622;--panel:#15263A;--edge:#22374E;--hit:#FFD43B;--hit-edge:#B88A00;--mint:#4FD1A5;--text:#E9F0F7;--muted:#9FB2C6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--text);font:500 17px/1.6 Nunito,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--hit);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--mint);outline-offset:2px;border-radius:4px}
+.wrap{max-width:720px;margin:0 auto;padding:24px 20px 64px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+header a{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none}
+header img{width:56px;height:56px}
+.brand{font:400 26px/1 "Bowlby One",Impact,sans-serif;letter-spacing:.5px}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+nav a{display:inline-block;min-height:44px;padding:10px 16px;border:3px solid #000;border-radius:14px;background:var(--panel);color:var(--text);font-weight:800;text-decoration:none;box-shadow:0 4px 0 #000}
+nav a[aria-current=page]{background:var(--hit);color:var(--ink);box-shadow:0 4px 0 var(--hit-edge)}
+.card{background:var(--panel);border:3px solid #000;border-radius:22px;padding:24px 22px;box-shadow:0 5px 0 #000}
+h1{font:400 34px/1.15 "Bowlby One",Impact,sans-serif;margin:0 0 6px}
+h2{font:900 21px/1.3 Nunito,sans-serif;margin:30px 0 6px;color:var(--hit)}
+.meta{color:var(--muted);margin:0 0 18px;font-weight:700}
+.lead{font-size:19px;font-weight:700}
+ul{padding-left:22px}li{margin:4px 0}
+strong{font-weight:900}
+.q{margin:22px 0 4px;font-weight:900;font-size:18px}
+.q+p{margin-top:0}
+footer{margin-top:28px;color:var(--muted);font-size:15px;text-align:center}
+@media (max-width:420px){h1{font-size:28px}.card{padding:20px 16px}}
