@@ -7,8 +7,8 @@ a:focus-visible{outline:3px solid var(--mint);outline-offset:2px;border-radius:4
 .wrap{max-width:720px;margin:0 auto;padding:24px 20px 64px}
 header{display:flex;align-items:center;gap:12px;margin-bottom:28px}
 header a{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none}
-header img{width:56px;height:56px}
-.brand{font:400 26px/1 "Bowlby One",Impact,sans-serif;letter-spacing:.5px}
+header .shark{width:56px;height:56px}
+header .logo{width:190px;height:auto}
 nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
 nav a{display:inline-block;min-height:44px;padding:10px 16px;border:3px solid #000;border-radius:14px;background:var(--panel);color:var(--text);font-weight:800;text-decoration:none;box-shadow:0 4px 0 #000}
 nav a[aria-current=page]{background:var(--hit);color:var(--ink);box-shadow:0 4px 0 var(--hit-edge)}

@@ -26,7 +26,7 @@ TEMPLATE = """<!DOCTYPE html>
 </head>
 <body>
 <div class="wrap">
-<header><a href="{up}"><img src="{up}shark.svg" alt="" width="56" height="56"><span class="brand">PRShark</span></a></header>
+<header><a href="{up}"><img class="shark" src="{up}shark.svg" alt="" width="56" height="56"><img class="logo" src="{up}logo.svg" alt="PRShark" width="190" height="44"></a></header>
 <nav aria-label="Pages">{nav}</nav>
 <main class="card">
 {body}
